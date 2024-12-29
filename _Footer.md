@@ -1,0 +1,2 @@
+# Sobre o Autor
+Meu nome é André Pestana Silva, sou desenvolvedor FullStack e um apaixonado por tecnologia que busca aprimorar e aprofundar cada vez mais nesse universo. Busco sempre explorar novos aprendizados, práticas e me atualizar com as novas tendências.
