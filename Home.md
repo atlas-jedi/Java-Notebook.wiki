@@ -1,1 +1,1 @@
-Welcome to the Java-Notebook wiki!
+Este repositório é a minha documentação completa sobre Java (a partir do que eu já aprendi), criado com o objetivo de servir como guia de consulta e de visualização da minha jornada de aprendizado. Aqui você encontrará tópicos fundamentais, avançados e busca da aplicação de práticas recomendadas para a linguagem Java.
