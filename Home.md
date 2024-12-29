@@ -24,3 +24,9 @@ APIs principais | Básicas (coleções, I/O, etc.). | Avançadas (JPA, Servlets,
 Servidor de Aplicação | Não necessário. | Necessário (ex.: Tomcat, WildFly).
 Escalabilidade | Limitada. | Alta (suporte a milhares de usuários).
 
+# Como funciona?
+
+Primeiramente o código é escrito em algum editor de texto em arquivo na extensão `.java`. Para esse código ser executado no computador, ele precisar passar por uma transformação no qual é realizada por um compilador. O arquivo produzido pelo compilador é chamado de arquivo binário ou arquivo executável. As etapas de compilação e execução requerem duas peças específicas de software que fazem parte do Java Development Kit (JDK). Você verá como baixar o JDK e instalá-lo mais adiante. Dentro do JDK existe um subconjunto chamado JRE (Java Runtime Environment), sendo necessário para executar uma aplicação Java.
+
+# Configurando o ambiente Java
+
